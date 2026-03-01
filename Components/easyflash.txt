@@ -1,0 +1,10 @@
+ef_get_env_blob
+
+char value[32];
+size_t len;
+/* 如果环境变量长度未知，可以先获取 Flash 上存储的实际长度，将通过 len 返回 */
+ef_get_env_blob("key", NULL, 0, &len);
+/* 如果长度已知，使用 value 缓冲区，存放读取回来的环境变量值数据，并将实际长度返回 */
+len = ef_get_env_blob("key", value, sizeof(value) , NULL);
+
+ef_set_env_blob

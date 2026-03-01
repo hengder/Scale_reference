@@ -1,0 +1,16 @@
+.\objects\ascii_pro.o: ..\..\User\Serial\ascii_pro.c
+.\objects\ascii_pro.o: ..\..\User\Serial\ascii_pro.h
+.\objects\ascii_pro.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\ascii_pro.o: ..\..\User\Serial\cmd_measures.h
+.\objects\ascii_pro.o: D:\Keil5\ARM\ARMCC\Bin\..\include\ctype.h
+.\objects\ascii_pro.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\ascii_pro.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\ascii_pro.o: ..\..\User\Serial\serial.h
+.\objects\ascii_pro.o: ..\..\User\Utils\util.h
+.\objects\ascii_pro.o: ..\..\User\Serial\cmd_systems.h
+.\objects\ascii_pro.o: ..\..\User\Serial\cmd_ads.h
+.\objects\ascii_pro.o: ..\..\User\Utils\log_usart.h
+.\objects\ascii_pro.o: ..\..\User\Serial\cmd_getvalues.h
+.\objects\ascii_pro.o: ..\..\User\Serial\cmd_calibrations.h
+.\objects\ascii_pro.o: ..\..\User\Serial\cmd_weightplatforms.h
+.\objects\ascii_pro.o: ..\..\User\Serial\cmd_filters.h

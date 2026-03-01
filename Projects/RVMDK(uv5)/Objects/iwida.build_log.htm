@@ -1,0 +1,136 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.37.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 heng0711, 1, LIC=Y2B1Q-NC4N8-68TFC-75J54-BTK5Z-L53WU
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.37.0.0
+Toolchain Path:  D:\Keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.37.0.0
+Dialog DLL:      DARMSTM.DLL V1.69.1.0
+Target DLL:      CMSIS_AGDI.dll V1.33.12.0
+Dialog DLL:      TARMSTM.DLL V1.67.1.0
+ 
+<h2>Project:</h2>
+E:\项目\1-5精密电子称项目\1-参考文件\software\iwida\Projects\RVMDK(uv5)\iwida.uvprojx
+Project File Date:  02/02/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil5\ARM\ARMCC\Bin'
+Build target 'IWIDA'
+compiling serial.c...
+..\..\User\Serial\serial.c(70): error:  #20: identifier "DMA_InitTypeDef" is undefined
+  		DMA_InitTypeDef DMA_InitStructure;
+..\..\User\Serial\serial.c(73): warning:  #223-D: function "DMA_DeInit" declared implicitly
+  		DMA_DeInit(DMA1_Channel4);  
+..\..\User\Serial\serial.c(76): error:  #20: identifier "DMA_DIR_PeripheralDST" is undefined
+  		DMA_InitStructure.DMA_DIR = DMA_DIR_PeripheralDST;
+..\..\User\Serial\serial.c(78): error:  #20: identifier "DMA_PeripheralInc_Disable" is undefined
+  		DMA_InitStructure.DMA_PeripheralInc = DMA_PeripheralInc_Disable;
+..\..\User\Serial\serial.c(79): error:  #20: identifier "DMA_MemoryInc_Enable" is undefined
+  		DMA_InitStructure.DMA_MemoryInc = DMA_MemoryInc_Enable;
+..\..\User\Serial\serial.c(80): error:  #20: identifier "DMA_PeripheralDataSize_Byte" is undefined
+  		DMA_InitStructure.DMA_PeripheralDataSize = DMA_PeripheralDataSize_Byte;
+..\..\User\Serial\serial.c(81): error:  #20: identifier "DMA_MemoryDataSize_Byte" is undefined
+  		DMA_InitStructure.DMA_MemoryDataSize = DMA_MemoryDataSize_Byte;
+..\..\User\Serial\serial.c(82): error:  #20: identifier "DMA_Mode_Normal" is undefined
+  		DMA_InitStructure.DMA_Mode = DMA_Mode_Normal;
+..\..\User\Serial\serial.c(83): error:  #20: identifier "DMA_Priority_VeryHigh" is undefined
+  		DMA_InitStructure.DMA_Priority = DMA_Priority_VeryHigh;
+..\..\User\Serial\serial.c(84): error:  #20: identifier "DMA_M2M_Disable" is undefined
+  		DMA_InitStructure.DMA_M2M = DMA_M2M_Disable;
+..\..\User\Serial\serial.c(85): warning:  #223-D: function "DMA_Init" declared implicitly
+  		DMA_Init(DMA1_Channel4, &DMA_InitStructure);
+..\..\User\Serial\serial.c(91): error:  #20: identifier "DMA_DIR_PeripheralSRC" is undefined
+  		DMA_InitStructure.DMA_DIR = DMA_DIR_PeripheralSRC;
+..\..\User\Serial\serial.c(235): warning:  #223-D: function "DMA_Cmd" declared implicitly
+      DMA_Cmd(DMA1_Channel4, ENABLE);
+..\..\User\Serial\serial.c(264): warning:  #223-D: function "DMA_GetCurrDataCounter" declared implicitly
+  		while (DMA_GetCurrDataCounter(DMA1_Channel4));
+..\..\User\Serial\serial.c(269): warning:  #223-D: function "DMA_Cmd" declared implicitly
+  		DMA_Cmd(DMA1_Channel4, DISABLE);
+..\..\User\Serial\serial.c: 5 warnings, 10 errors
+".\Objects\iwida.axf" - 10 Error(s), 5 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.4.0.pack
+                ARM.CMSIS.5.4.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.1.2
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.2.3.0.pack
+                Keil.STM32F1xx_DFP.2.3.0
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+   * Component: Startup Version: 1.0.0
+   * Component: Flash Version: 3.5.0
+   * Component: Framework Version: 3.5.1
+   * Component: GPIO Version: 3.5.0
+   * Component: RCC Version: 3.5.0
+   * Component: SPI Version: 3.5.0
+   * Component: TIM Version: 3.5.0
+   * Component: USART Version: 3.5.0
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/Device/STM32F103C8
+  ./RTE/_IWIDA
+  D:/Keil5/ARM/PACK/ARM/CMSIS/5.4.0/CMSIS/Core/Include
+  D:/Keil5/ARM/PACK/Keil/STM32F1xx_DFP/2.3.0/Device/Include
+  D:/Keil5/ARM/PACK/Keil/STM32F1xx_DFP/2.3.0/Device/StdPeriph_Driver/inc
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.1.2
+
+   * Component: Keil::Device:Startup:1.0.0
+      Source file:   Device/Source/system_stm32f10x.c
+      Source file:   Device/Source/ARM/startup_stm32f10x_md.s
+      Source file:   Device/Source/ARM/STM32F1xx_OPT.s
+      Include file:  RTE_Driver/Config/RTE_Device.h
+
+   * Component: Keil::Device:StdPeriph Drivers:Flash:3.5.0
+      Include file:  Device/StdPeriph_Driver/inc/stm32f10x_flash.h
+      Source file:   Device/StdPeriph_Driver/src/stm32f10x_flash.c
+
+   * Component: Keil::Device:StdPeriph Drivers:Framework:3.5.1
+      Source file:   Device/StdPeriph_Driver/templates/stm32f10x_conf.h
+      Include file:  Device/StdPeriph_Driver/templates/stm32f10x_it.h
+      Source file:   Device/StdPeriph_Driver/src/misc.c
+      Include file:  Device/StdPeriph_Driver/inc/misc.h
+      Source file:   Device/StdPeriph_Driver/templates/stm32f10x_it.c
+
+   * Component: Keil::Device:StdPeriph Drivers:GPIO:3.5.0
+      Include file:  Device/StdPeriph_Driver/inc/stm32f10x_gpio.h
+      Source file:   Device/StdPeriph_Driver/src/stm32f10x_gpio.c
+
+   * Component: Keil::Device:StdPeriph Drivers:RCC:3.5.0
+      Include file:  Device/StdPeriph_Driver/inc/stm32f10x_rcc.h
+      Source file:   Device/StdPeriph_Driver/src/stm32f10x_rcc.c
+
+   * Component: Keil::Device:StdPeriph Drivers:SPI:3.5.0
+      Include file:  Device/StdPeriph_Driver/inc/stm32f10x_spi.h
+      Source file:   Device/StdPeriph_Driver/src/stm32f10x_spi.c
+
+   * Component: Keil::Device:StdPeriph Drivers:TIM:3.5.0
+      Include file:  Device/StdPeriph_Driver/inc/stm32f10x_tim.h
+      Source file:   Device/StdPeriph_Driver/src/stm32f10x_tim.c
+
+   * Component: Keil::Device:StdPeriph Drivers:USART:3.5.0
+      Include file:  Device/StdPeriph_Driver/inc/stm32f10x_usart.h
+      Source file:   Device/StdPeriph_Driver/src/stm32f10x_usart.c
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
